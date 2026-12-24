@@ -9,7 +9,7 @@ description: >-
   of concept pages (Karpathy's LLM-wiki pattern) PLUS a learner ledger — per-concept
   strength, misconception log, and FSRS-scheduled retrieval cards. The load-bearing
   invariant: only retrieval events (ledger_record / review_grade) move strength;
-  reading never does. Contributes 12 tools (wiki_file/wiki_page/review_next/...),
+  reading never does. Contributes 17 tools (wiki_file/wiki_page/review_next/...),
   a `learning-tutor` skill encoding the evidence-based tutoring policy (probe-first
   diagnosis, tiered scaffolding, answer-holding, plain-spoken correction, restatement
   filing), a console Wiki view, and an optional review-nudge surface that emits

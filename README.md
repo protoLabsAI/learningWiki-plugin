@@ -17,12 +17,15 @@ deliberately declines) is documented in [SEAMS.md](./SEAMS.md).
 
 ## What it contributes
 
-- **13 tools** — `wiki_index` / `wiki_page` / `wiki_file` / `wiki_link` (content
+- **17 tools** — `wiki_index` / `wiki_page` / `wiki_file` / `wiki_link` (content
   model, typed edges incl. `prerequisite`), `ledger_status` / `ledger_record` /
   `ledger_misconception` (learner model), `card_add` / `review_next` /
   `review_grade` (FSRS review loop), `wiki_map` (**the knowledge map**: your
   wiki as a tier-colored SVG with prerequisite arrows, rendered inline in chat
-  via the media store), `wiki_export` (markdown dump), `wiki_research`
+  via the media store), `wiki_export` (markdown dump, or an archive),
+  `wiki_import` (load an archive from another instance; new pages are added and
+  existing ones skipped, but `mode="replace"` **overwrites** pages with the
+  same slug), `wiki_research`
   (optional [rabbit-hole](https://github.com/protoLabsAI/rabbit-hole.io)
   `rh` CLI acquisition, off by default). Plus **tutor knobs** on a host:
   `tutor_knobs` / `tutor_tune` / `tutor_preset` live-tune `desired_retention`
